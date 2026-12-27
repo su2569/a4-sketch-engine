@@ -7,7 +7,7 @@ description: 用 a4-sketch-engine 把图片转成上万可编辑矢量形状（i
 
 面向 Agent 的 Node.js 画板引擎：多模式笔触、块检测填色、SVG 形状图层、画布编号 + JSON DSL + CLI + MCP。核心能力是**把位图矢量化成可编辑 shape，渲染结果接近原图**。
 
-项目位置：`K:\src\a4-sketch-engine`（运行 `npm i` 已装好依赖；Node 18+）。所有命令在该目录下执行。
+项目位置：`K:\project\a4-sketch-engine`（运行 `npm i` 已装好依赖；Node 18+）。所有命令在该目录下执行。
 
 ## 一、图片复刻（首选路径）
 
