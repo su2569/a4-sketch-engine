@@ -8,12 +8,6 @@
 
 运行环境：Node 18+（实测 v24）、ESM，核心依赖仅 `@napi-rs/canvas`（MCP 入口额外依赖 `@modelcontextprotocol/sdk` + `zod`）。
 
-<p align="center">
-  <img src="assets/vectorize-a.jpg" width="32%" alt="a4-sketch-engine 矢量化复刻 蓝发少女">
-  <img src="assets/vectorize-b.jpg" width="32%" alt="a4-sketch-engine 矢量化复刻 猫耳少女">
-  <img src="assets/vectorize-c.jpg" width="32%" alt="a4-sketch-engine 矢量化复刻 电车场景">
-</p>
-
 ## 特性
 
 - **位图矢量化 v12**：任意 JPG/PNG → 上万可编辑形状（每色一条路径），像素级共享边界平铺，几何误差为零；512 色实测 MAE 1.33~2.00，NDJSON 路径用相对 `h/v` 紧凑编码，体积较 v11 再降 52%~58%。
@@ -354,8 +348,6 @@ demo.js / showcase*.js 演示与效果图生成
 test*.js              各套件测试
 docs/                 设计文档与交接说明
 skills/a4-sketch/     给 AI Agent 用的技能说明
-test-imgs/            测试图
-assets/               README 展示图
 ```
 
 ## 参考
