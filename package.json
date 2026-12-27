@@ -1,0 +1,45 @@
+{
+  "name": "a4-sketch-engine",
+  "version": "0.6.2-beta",
+  "description": "Node.js AI 画板引擎：多模式笔触、块填色、shapes 图层、渐变、剪切、抗锯齿；画布编号管理 + JSON 命令 DSL + CLI + MCP，面向 AI Agent 调用",
+  "main": "index.js",
+  "bin": {
+    "a4-sketch": "./cli.js"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./canvas-manager.js": "./canvas-manager.js",
+    "./dsl.js": "./dsl.js",
+    "./vectorize.js": "./vectorize.js",
+    "./mcp-server.js": "./mcp-server.js",
+    "./svg-io.js": "./svg-io.js",
+    "./gpu-renderer.js": "./gpu-renderer.js",
+    "./image2shapes.js": "./image2shapes.js"
+  },
+  "scripts": {
+    "test": "node test.js && node test-extra.js && node test-enhanced.js && node test-shapes.js && node test-canvas.js && node test-mcp.js && node test-svg.js && node test-vectorize.js",
+    "test:core": "node test.js && node test-extra.js && node test-enhanced.js && node test-shapes.js && node test-svg.js",
+    "demo": "node demo.js",
+    "showcase": "node showcase.js && node showcase-enhanced.js && node showcase-anime.js",
+    "mcp": "node mcp-server.js"
+  },
+  "keywords": [
+    "canvas",
+    "sketch",
+    "drawing",
+    "a4",
+    "napi-rs-canvas",
+    "mcp",
+    "ai-tools",
+    "agent"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@napi-rs/canvas": "^1.2.1",
+    "imagetracerjs": "^1.2.6",
+    "zod": "^3.25.0"
+  }
+}

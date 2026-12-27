@@ -1,0 +1,40 @@
+# 依赖
+node_modules/
+
+# 运行产物与缓存
+out/
+in/
+canvases/
+.cache/
+.cache-exp/
+dist/
+*.log
+.dsh-*.txt
+
+# 过渡文档（不随仓库发布）
+docs/
+
+# 实验/调试脚本
+analyze-shapes.mjs
+compare.mjs
+crop*.mjs
+dbg-*.js
+diag*.mjs
+diag-gap.js
+exp-*.mjs
+image2shapes-tune.js
+measure-peak.mjs
+mem*.mjs
+probe-*.mjs
+stream-*.mjs
+tune-*.mjs
+zoom.mjs
+
+# 系统与备份
+.DS_Store
+Thumbs.db
+*.bak
+*.bak.js
+
+# 过渡说明文档
+修复说明-*.md
