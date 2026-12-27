@@ -41,3 +41,10 @@ Thumbs.db
 test-imgs/
 
 assets/
+
+demo*.js
+showcase*.js
+diag.js
+analyze.js
+density.js
+pi-tune.js
